@@ -81,9 +81,9 @@ copy, event-loop dependency, and alternatives.
 
 | Component | Commit |
 |---|---|
-| Proton Experimental (`experimental_11.0`) | `871b0bf1402dd9632a16495a2def7036161e771c` |
-| Wine | `7b3ceaf8644bb5d57140903e12897efac69be16a` |
-| DXVK | `a78a467cadb22bee928904290cf8e7921b121851` |
+| Proton Experimental (`experimental_11.0`) | `9b2d233cff80aa4070bcd0b75eb784bee7d691e4` |
+| Wine | `9e1b158b072aa45e46e316b60cfac44dedeaed3b` |
+| DXVK | `9e57fa0b2c5b495ba1c890017d659935e5f1df65` |
 
 The Wine submodule remains upstream-pinned; the downstream changes live in
 `fusion/patches/wine/`. Apply them with `python3 fusion/scripts/prepare.py`.

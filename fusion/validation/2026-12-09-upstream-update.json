@@ -1,0 +1,6881 @@
+{
+  "date": "2026-12-09T21:54:08.574941+01:00",
+  "upstream": {
+    "schema": 1,
+    "selected_at": "2026-12-09",
+    "proton": {
+      "repository": "https://github.com/ValveSoftware/Proton.git",
+      "branch": "experimental_11.0",
+      "commit": "9b2d233cff80aa4070bcd0b75eb784bee7d691e4"
+    },
+    "wine": {
+      "repository": "https://github.com/ValveSoftware/wine.git",
+      "commit": "9e1b158b072aa45e46e316b60cfac44dedeaed3b"
+    },
+    "dxvk": {
+      "repository": "https://github.com/doitsujin/dxvk.git",
+      "commit": "9e57fa0b2c5b495ba1c890017d659935e5f1df65"
+    },
+    "reference_runtime": "experimental-11.0-20261203b-x86_64",
+    "stable_release_at_selection": "proton-11.0-3"
+  },
+  "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+  "suite": [
+    {
+      "effect": 0,
+      "requested_bursts": 30,
+      "samples": 60,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "36865ee79ba5d04b5ba97a2937f7d760620e0bff51d63e94b4dd373dd9d29bd6",
+        "winex11.so": "80dfba20770e477cf78b7a5b1f920503217093a88f0589ac9d9729bf85f806f9"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 14.753,
+      "stale_30ms": 28,
+      "stale_200ms": 28,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16777215,
+          "correct": false
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "stock-discard"
+    },
+    {
+      "effect": 1,
+      "requested_bursts": 30,
+      "samples": 60,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "36865ee79ba5d04b5ba97a2937f7d760620e0bff51d63e94b4dd373dd9d29bd6",
+        "winex11.so": "80dfba20770e477cf78b7a5b1f920503217093a88f0589ac9d9729bf85f806f9"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 14.389,
+      "stale_30ms": 25,
+      "stale_200ms": 25,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16711935,
+          "correct": false
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16777215,
+          "correct": false
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "stock-flip"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 100,
+      "samples": 200,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 42.634,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 60,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 60,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 61,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 61,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 62,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 62,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 63,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 63,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 64,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 64,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 65,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 65,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 66,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 66,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 67,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 67,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 68,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 68,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 69,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 69,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 70,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 70,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 71,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 71,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 72,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 72,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 73,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 73,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 74,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 74,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 75,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 75,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 76,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 76,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 77,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 77,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 78,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 78,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 79,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 79,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 80,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 80,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 81,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 81,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 82,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 82,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 83,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 83,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 84,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 84,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 85,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 85,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 86,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 86,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 87,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 87,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 88,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 88,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 89,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 89,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 90,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 90,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 91,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 91,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 92,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 92,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 93,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 93,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 94,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 94,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 95,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 95,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 96,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 96,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 97,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 97,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 98,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 98,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 99,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 99,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-discard"
+    },
+    {
+      "effect": 1,
+      "requested_bursts": 100,
+      "samples": 200,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 42.376,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 60,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 60,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 61,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 61,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 62,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 62,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 63,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 63,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 64,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 64,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 65,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 65,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 66,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 66,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 67,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 67,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 68,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 68,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 69,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 69,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 70,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 70,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 71,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 71,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 72,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 72,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 73,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 73,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 74,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 74,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 75,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 75,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 76,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 76,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 77,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 77,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 78,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 78,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 79,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 79,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 80,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 80,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 81,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 81,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 82,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 82,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 83,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 83,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 84,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 84,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 85,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 85,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 86,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 86,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 87,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 87,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 88,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 88,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 89,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 89,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 90,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 90,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 91,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 91,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 92,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 92,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 93,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 93,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 94,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 94,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 95,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 95,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 96,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 96,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 97,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 97,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 98,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 98,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 99,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 99,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-flip"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 40,
+      "samples": 80,
+      "size": 384,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 18.291,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-small"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 60,
+      "samples": 120,
+      "size": 580,
+      "resize": true,
+      "minimize": true,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 27.535,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 40,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 41,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 42,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 43,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 44,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 45,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 46,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 47,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 48,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 49,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 50,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 51,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 52,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 53,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 54,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 55,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 56,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 57,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 58,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 59,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-resize-minimize"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 40,
+      "samples": 80,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 2,
+      "cpu_ms": 2,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 18.588,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 30,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 31,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 32,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 33,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 34,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 35,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 36,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 37,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 38,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 39,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-gpu-load"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 30,
+      "samples": 60,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 14.736,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 20,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 21,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 22,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 23,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 16776960,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 24,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 25,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 26,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 27,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 28,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16777215,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 29,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-fifo"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 20,
+      "samples": 40,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": true,
+      "continuous_present": null,
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 10.532,
+      "stale_30ms": 13,
+      "stale_200ms": 13,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 1,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 255,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 30,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 2,
+          "delay_ms": 200,
+          "expected": 1,
+          "pixel": 65280,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 3,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 4,
+          "delay_ms": 30,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 4,
+          "delay_ms": 200,
+          "expected": 3,
+          "pixel": 65535,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 5,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 6,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 7,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 7,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65535,
+          "correct": true
+        },
+        {
+          "burst": 8,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 8,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 9,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 10,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 11,
+          "delay_ms": 30,
+          "expected": 2,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 11,
+          "delay_ms": 200,
+          "expected": 2,
+          "pixel": 16777215,
+          "correct": false
+        },
+        {
+          "burst": 12,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 12,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16711680,
+          "correct": false
+        },
+        {
+          "burst": 13,
+          "delay_ms": 30,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 13,
+          "delay_ms": 200,
+          "expected": 5,
+          "pixel": 16711935,
+          "correct": true
+        },
+        {
+          "burst": 14,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 14,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 15,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 15,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 16776960,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 16,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 65280,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 30,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 17,
+          "delay_ms": 200,
+          "expected": 4,
+          "pixel": 16744448,
+          "correct": false
+        },
+        {
+          "burst": 18,
+          "delay_ms": 30,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 18,
+          "delay_ms": 200,
+          "expected": 0,
+          "pixel": 16711680,
+          "correct": true
+        },
+        {
+          "burst": 19,
+          "delay_ms": 30,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        },
+        {
+          "burst": 19,
+          "delay_ms": 200,
+          "expected": 6,
+          "pixel": 255,
+          "correct": false
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-disabled"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 1,
+      "samples": 2,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 1000,
+      "module_hashes": {
+        "win32u.so": "36865ee79ba5d04b5ba97a2937f7d760620e0bff51d63e94b4dd373dd9d29bd6",
+        "winex11.so": "80dfba20770e477cf78b7a5b1f920503217093a88f0589ac9d9729bf85f806f9"
+      },
+      "damage_disabled": false,
+      "continuous_present": {
+        "frames": 1000,
+        "mean_present_us": 56
+      },
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 3.361,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "stock-throughput"
+    },
+    {
+      "effect": 0,
+      "requested_bursts": 1,
+      "samples": 2,
+      "size": 580,
+      "resize": false,
+      "minimize": false,
+      "gpu_copies": 0,
+      "cpu_ms": 0,
+      "stress_frames": 1000,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      },
+      "damage_disabled": false,
+      "continuous_present": {
+        "frames": 1000,
+        "mean_present_us": 58
+      },
+      "damage_events": 0,
+      "damage_copies": 0,
+      "elapsed_s": 3.354,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "detail": [
+        {
+          "burst": 0,
+          "delay_ms": 30,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        },
+        {
+          "burst": 0,
+          "delay_ms": 200,
+          "expected": 7,
+          "pixel": 16744448,
+          "correct": true
+        }
+      ],
+      "proton_version": "1796320464 experimental-11.0-20261203b-x86_64",
+      "case": "patched-throughput"
+    }
+  ],
+  "runtime_probes": {
+    "language_api": "passed",
+    "panel_cases": [
+      {
+        "disabled": false,
+        "override_redirect": {
+          "Panel": false,
+          "Bar": false,
+          "HUD": true,
+          "Other": true
+        }
+      },
+      {
+        "disabled": true,
+        "override_redirect": {
+          "Panel": true,
+          "Bar": true,
+          "HUD": true,
+          "Other": true
+        }
+      }
+    ],
+    "runtime": "Proton-Fusion"
+  },
+  "first_paint": {
+    "runtime": "Proton-Fusion",
+    "dpi": 96,
+    "unaware": false,
+    "gpu": null,
+    "expected_gpu_hidden": false,
+    "cases": [
+      {
+        "disabled": true,
+        "alpha": false,
+        "black": false,
+        "waiting_samples": 98,
+        "prematurely_visible": 98,
+        "painted_samples": 115
+      },
+      {
+        "disabled": false,
+        "alpha": false,
+        "black": false,
+        "waiting_samples": 96,
+        "prematurely_visible": 0,
+        "painted_samples": 115
+      },
+      {
+        "disabled": false,
+        "alpha": true,
+        "black": false,
+        "waiting_samples": 96,
+        "prematurely_visible": 0,
+        "painted_samples": 115
+      },
+      {
+        "disabled": false,
+        "alpha": false,
+        "black": true,
+        "waiting_samples": 97,
+        "prematurely_visible": 0,
+        "painted_samples": 114
+      }
+    ]
+  },
+  "gpu_panel_after": {
+    "runtime": "Proton-Fusion",
+    "dpi": 144,
+    "unaware": true,
+    "gpu": "after",
+    "expected_gpu_hidden": false,
+    "cases": [
+      {
+        "disabled": false,
+        "alpha": false,
+        "black": false,
+        "waiting_samples": 97,
+        "prematurely_visible": 0,
+        "painted_samples": 113
+      }
+    ]
+  },
+  "gpu_panel_before": {
+    "runtime": "Proton-Fusion",
+    "dpi": 144,
+    "unaware": true,
+    "gpu": "before",
+    "expected_gpu_hidden": false,
+    "cases": [
+      {
+        "disabled": false,
+        "alpha": false,
+        "black": false,
+        "waiting_samples": 105,
+        "prematurely_visible": 105,
+        "painted_samples": 113
+      }
+    ]
+  },
+  "x11_faults": [
+    {
+      "runtime": "baseline",
+      "case": "create",
+      "fault": "BadDrawable",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "destroy",
+      "fault": "BadDamage",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "subtract",
+      "fault": "BadDamage",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "crtc",
+      "fault": "BadRRCrtc",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "crtc-xcb",
+      "fault": "BadRRCrtc",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "unexpected-randr",
+      "fault": "BadRRCrtc",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "baseline",
+      "case": "unexpected",
+      "fault": "BadAtom",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "patched",
+      "case": "create",
+      "fault": "BadDrawable",
+      "exit": 0,
+      "fatal": false,
+      "samples": 24,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      }
+    },
+    {
+      "runtime": "patched",
+      "case": "destroy",
+      "fault": "BadDamage",
+      "exit": 0,
+      "fatal": false,
+      "samples": 24,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      }
+    },
+    {
+      "runtime": "patched",
+      "case": "subtract",
+      "fault": "BadDamage",
+      "exit": 0,
+      "fatal": false,
+      "samples": 24,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      }
+    },
+    {
+      "runtime": "patched",
+      "case": "crtc",
+      "fault": "BadRRCrtc",
+      "exit": 0,
+      "fatal": false,
+      "samples": 24,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      }
+    },
+    {
+      "runtime": "patched",
+      "case": "crtc-xcb",
+      "fault": "BadRRCrtc",
+      "exit": 0,
+      "fatal": false,
+      "samples": 24,
+      "stale_30ms": 0,
+      "stale_200ms": 0,
+      "module_hashes": {
+        "win32u.so": "8222ae4ac5677eff7dd04accd7e6ff2dbe95595c1d23154b5d7ce40511d03242",
+        "winex11.so": "0de0d1b4b6958d3a9c1532672c2314b3cc2994f4fbef3c9ae261d52a9a2602d0"
+      }
+    },
+    {
+      "runtime": "patched",
+      "case": "unexpected-randr",
+      "fault": "BadRRCrtc",
+      "exit": 1,
+      "fatal": true
+    },
+    {
+      "runtime": "patched",
+      "case": "unexpected",
+      "fault": "BadAtom",
+      "exit": 1,
+      "fatal": true
+    }
+  ],
+  "native_overlay": true,
+  "full_sdk_validated": false
+}

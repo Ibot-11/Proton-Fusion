@@ -67,6 +67,14 @@ clients created before or after showing the panel. GDI first-paint, subsequent
 alpha, deliberately black content and resize/minimize frame tests still pass.
 See `fusion/validation/2026-11-04-gpu-panel-visibility.json`.
 
+On 2026-12-09, the fork was updated onto `experimental-11.0-20261203b`
+(`9b2d233cff80aa4070bcd0b75eb784bee7d691e4`) and re-validated across all four
+regression suites: the 11-case D3D11 child-present suite (stock controls
+reproducing stale frames, all patched cases at 0 stale frames), `bcp47langs` and
+persistent Qt panel probes, GDI and GPU first-paint visibility probes, and the
+7-case X11/RandR fault injection suite. Results are recorded in
+`fusion/validation/2026-12-09-upstream-update.json`.
+
 The local runtime
 uses host-built x86_64 Unix modules on the matching official runtime. Native
 module CI and a manual complete SDK build workflow are included. Real Fusion

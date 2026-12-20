@@ -1,0 +1,17 @@
+diff --git a/dlls/winex11.drv/bitblt.c b/dlls/winex11.drv/bitblt.c
+--- a/dlls/winex11.drv/bitblt.c
++++ b/dlls/winex11.drv/bitblt.c
+@@ -1625,7 +1625,12 @@
+         BOOL ok;
+ 
+         shminfo->readOnly = True;
+-        X11DRV_expect_error( gdi_display, xshm_error_handler, NULL );
++        /* Do not hold the Xlib user lock across XSync. A window surface flush
++         * on another thread can read an X error from gdi_display at the same
++         * time; libX11 then waits for the user lock in _XError while this
++         * thread waits for that reader in _XReply, and both block forever.
++         * The error serial still scopes the expected error to XShmAttach. */
++        X11DRV_expect_error_no_user_lock( gdi_display, xshm_error_handler, NULL );
+         ok = (XShmAttach( gdi_display, shminfo ) != 0);
+         XSync( gdi_display, False );
+         if (!X11DRV_check_error() && ok)

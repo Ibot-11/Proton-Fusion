@@ -4,3 +4,4 @@
 0004-winex11-reveal-fusion-panels-after-first-paint.patch
 0005-winex11-handle-retired-randr-crtcs.patch
 0006-winex11-avoid-user-lock-deadlock-in-xshm-attach.patch
+0007-server-rearm-fd-write-after-send-leaves-socket-unwritable.patch

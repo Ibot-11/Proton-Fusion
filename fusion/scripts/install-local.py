@@ -33,6 +33,7 @@ try:
     payload = {
         'files/lib/wine/x86_64-unix/win32u.so': args.unix_build/'dlls/win32u/win32u.so',
         'files/lib/wine/x86_64-unix/winex11.so': args.unix_build/'dlls/winex11.drv/winex11.so',
+        'files/bin/wineserver': args.unix_build/'server/wineserver',
         'files/lib/wine/x86_64-windows/bcp47langs.dll': args.pe_build/'dlls/bcp47langs/x86_64-windows/bcp47langs.dll',
         'proton': ROOT/'proton', 'fusion/__init__.py': ROOT/'fusion/__init__.py',
         'fusion/profile.py': ROOT/'fusion/profile.py', 'fusion/dxvk.conf': ROOT/'fusion/dxvk.conf',

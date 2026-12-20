@@ -20,5 +20,5 @@ autoreconf -f
 mkdir -p -- "$FUSION_BUILD"
 cd -- "$FUSION_BUILD"
 "$FUSION_SOURCE/wine/configure" --enable-win64 --with-xdamage --without-mingw --without-wayland --without-gstreamer --disable-tests
-make -j"${FUSION_BUILD_JOBS:-$(nproc)}" dlls/win32u/win32u.so dlls/winex11.drv/winex11.so
-echo "Host-local modules: $FUSION_BUILD/dlls/{win32u/win32u.so,winex11.drv/winex11.so}"
+make -j"${FUSION_BUILD_JOBS:-$(nproc)}" dlls/win32u/win32u.so dlls/winex11.drv/winex11.so server/wineserver
+echo "Host-local modules: $FUSION_BUILD/dlls/{win32u/win32u.so,winex11.drv/winex11.so} $FUSION_BUILD/server/wineserver"

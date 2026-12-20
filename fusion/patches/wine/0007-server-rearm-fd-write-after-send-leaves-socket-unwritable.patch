@@ -1,0 +1,28 @@
+diff --git a/server/sock.c b/server/sock.c
+--- a/server/sock.c
++++ b/server/sock.c
+@@ -4180,6 +4180,24 @@
+         sock->reported_events &= ~AFD_POLL_WRITE;
+         sock_reselect( sock );
+     }
++    else if (sock->type == WS_SOCK_STREAM && (sock->reported_events & AFD_POLL_WRITE)
++             && (list_count( &sock->write_q.queue ) > 1 || !check_fd_events( sock->fd, POLLOUT )))
++    {
++        /* A successful send() which leaves the socket not writable must re-arm
++         * AFD_POLL_WRITE as well. Windows buffers more data than the Unix
++         * socket (in particular after SO_SNDBUF is set, as curl does with the
++         * value from SIO_IDEAL_SEND_BACKLOG_QUERY), so there a successful send
++         * leaves the socket writable. Here the Unix send buffer may now be
++         * full, or the rest of a short write may still be queued in write_q
++         * (this async itself is still queued at this point). select() then
++         * reports the socket as not writable, and an application which then
++         * waits for FD_WRITE (like curl's Winsock multi_wait()) would never
++         * get it, since AFD_POLL_WRITE was already reported and the socket is
++         * no longer polled for POLLOUT. */
++        sock->pending_events &= ~AFD_POLL_WRITE;
++        sock->reported_events &= ~AFD_POLL_WRITE;
++        sock_reselect( sock );
++    }
+ 
+     release_object( iosb );
+     release_object( sock );

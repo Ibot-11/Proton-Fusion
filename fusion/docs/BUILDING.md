@@ -40,7 +40,7 @@ SDK redistributable.
 
 ## Native module experiment
 
-The native step builds `win32u.so` and `winex11.so` for the local x86_64 host. A
+The native step builds `win32u.so`, `winex11.so` and `wineserver` for the local x86_64 host. A
 second Clang PE step builds the patched `bcp47langs.dll`. These steps require
 GCC, Make, Autoconf/Autoheader, Bison, Flex, Perl, Python, X11/XComposite/XDamage
 development files, and the optional development libraries detected by Wine.

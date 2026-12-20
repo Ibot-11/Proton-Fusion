@@ -8,6 +8,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 PAYLOAD = ('proton', 'fusion/__init__.py', 'fusion/profile.py', 'fusion/dxvk.conf',
+           'files/bin/wineserver',
            'files/lib/wine/x86_64-unix/win32u.so',
            'files/lib/wine/x86_64-unix/winex11.so',
            'files/lib/wine/x86_64-windows/bcp47langs.dll')
@@ -28,7 +29,7 @@ def write(runtime, kind):
                 features=dict(child_damage=1, managed_qt_panels=1, bcp47_user_languages=1, profile_defaults=1,
                               qt_panel_first_paint=1, qt_panel_gpu_visibility=1,
                               x11_resource_lifetime=1, x11_unchecked_randr=1,
-                              x11_xshm_no_user_lock=1),
+                              x11_xshm_no_user_lock=1, winsock_write_rearm=1),
                 files=files)
     (runtime / 'fusion-runtime.json').write_text(json.dumps(data, indent=2) + '\n')
     return data
